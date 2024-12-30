@@ -1,3 +1,0 @@
-# monotony
-
-- [Running](Running.md)
