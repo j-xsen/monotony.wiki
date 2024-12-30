@@ -24,7 +24,7 @@ Abstract object to be used to define locations
 
 # Home
 
-_Inherits from [Location](../Location.md)_
+_Inherits from [Location](https://github.com/j-xsen/monotony/wiki/Location)_
 
 The starting Location.
 
@@ -44,7 +44,7 @@ The starting Location.
 
 # Work
 
-_Inherits from [Location](../Location.md)_
+_Inherits from [Location](https://github.com/j-xsen/monotony/wiki/Location)_
 
 Where the work mini-game takes place.
 
