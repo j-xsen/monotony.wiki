@@ -1,6 +1,6 @@
 # Location
 
-_Inherits from [](Notifier.md)_
+_Inherits from [Notifier](../Notifier.md)_
 
 Abstract object to be used to define locations
 
@@ -17,3 +17,38 @@ Abstract object to be used to define locations
 | Name             | Description                    |
 |------------------|--------------------------------|
 | set_stage(stage) | Sets the stage of the Location |
+
+
+***
+
+
+# Home
+
+_Inherits from [Location](../Location.md)_
+
+The starting Location.
+
+## Actions
+
+### Stage One
+- WakeUp ([](Action.md))
+
+### Stage Two
+- GoToWork ([](Action.md))
+- Eat ([](DelayAction.md))
+- Bathe ([](DelayAction.md))
+
+
+***
+
+
+# Work
+
+_Inherits from [Location](../Location.md)_
+
+Where the work mini-game takes place.
+
+## Actions
+
+### Stage One
+[none]
