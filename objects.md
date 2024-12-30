@@ -1,3 +1,0 @@
-# objects
-
-Start typing here...
